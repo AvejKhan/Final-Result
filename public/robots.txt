@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/*
+
+Sitemap: https://avejkhan.github.io/Khan-Multiservices-and-CSC/sitemap.xml

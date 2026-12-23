@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --color-navy-950: #08182E;
+  --color-navy-900: #0F294A;
+  --color-navy-800: #163A66;
+  --color-navy-700: #1E4D85;
+  --color-saffron-500: #F97316;
+  --color-saffron-600: #EA580C;
+  --color-saffron-50: #FFF7ED;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "cat-aadhaar",
+    "name": "Aadhaar Services",
+    "slug": "aadhaar-services",
+    "description": "Aadhaar update guidance, demographic corrections, mobile linking guidance, and e-Aadhaar printouts.",
+    "icon": "Fingerprint",
+    "order": 1
+  },
+  {
+    "id": "cat-pan",
+    "name": "PAN Card Services",
+    "slug": "pan-card-services",
+    "description": "New PAN applications, corrections, reprints, e-PAN downloads, and Aadhaar-PAN linking assistance.",
+    "icon": "CreditCard",
+    "order": 2
+  },
+  {
+    "id": "cat-certificates",
+    "name": "Government Certificates",
+    "slug": "government-certificates",
+    "description": "Assistance for Income, Caste, Domicile, Birth/Death, and Ration Card documentation.",
+    "icon": "FileCheck2",
+    "order": 3
+  },
+  {
+    "id": "cat-banking-aeps",
+    "name": "Banking and AEPS",
+    "slug": "banking-and-aeps",
+    "description": "Aadhaar Enabled Payment System (AEPS), Micro-ATM cash withdrawals, balance enquiry, and EPF/pension help.",
+    "icon": "Landmark",
+    "order": 4
+  },
+  {
+    "id": "cat-money-transfer",
+    "name": "Money Transfer",
+    "slug": "money-transfer",
+    "description": "Domestic money transfer assistance to bank accounts across India with printed transaction receipts.",
+    "icon": "ArrowLeftRight",
+    "order": 5
+  },
+  {
+    "id": "cat-schemes",
+    "name": "Government Schemes",
+    "slug": "government-schemes",
+    "description": "Form filling and status check support for PM-Kisan, E-Shram, Ayushman Bharat, and state welfare schemes.",
+    "icon": "Building2",
+    "order": 6
+  },
+  {
+    "id": "cat-education",
+    "name": "Education Services",
+    "slug": "education-services",
+    "description": "MahaDBT & NSP scholarship submissions, competitive exam forms, and college admission portals.",
+    "icon": "GraduationCap",
+    "order": 7
+  },
+  {
+    "id": "cat-insurance",
+    "name": "Insurance",
+    "slug": "insurance",
+    "description": "Two-wheeler, four-wheeler, health, life, and crop insurance policy assistance and renewals.",
+    "icon": "ShieldCheck",
+    "order": 8
+  },
+  {
+    "id": "cat-bills",
+    "name": "Bill Payments and Recharges",
+    "slug": "bill-payments-and-recharges",
+    "description": "Electricity, water, piped gas, broadband, mobile & DTH recharges, and LPG cylinder refill bookings.",
+    "icon": "Zap",
+    "order": 9
+  },
+  {
+    "id": "cat-business-csc",
+    "name": "Business and CSC Services",
+    "slug": "business-and-csc-services",
+    "description": "Shop Act, Udyam, FSSAI, ITR & GST filing assistance, DSC tokens, Passport, Voter ID, and RTO forms.",
+    "icon": "Briefcase",
+    "order": 10
+  },
+  {
+    "id": "cat-other",
+    "name": "Other Digital Services",
+    "slug": "other-digital-services",
+    "description": "High-speed Xerox/photocopy, document scanning, lamination, and rail/bus/flight ticket bookings.",
+    "icon": "Printer",
+    "order": 11
+  }
+]

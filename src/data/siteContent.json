@@ -1,0 +1,175 @@
+{
+  "siteContent": {
+    "businessName": "Khan MultiServices & CSC Center",
+    "tagline": "Digital, Banking & Citizen Assistance Hub",
+    "heroBadge": "Serving Badnapur & Jalna District Since 2018",
+    "heroTitle": "Reliable Digital, Banking & Citizen Documentation Under One Roof",
+    "heroSubtitle": "From PAN cards, Aadhaar guidance, and state certificates to AEPS cash withdrawals, money transfers, scholarships, and bill payments — fast, transparent, and local assistance in Badnapur.",
+    "aboutHeading": "Bringing Accessible Digital Assistance to Badnapur",
+    "aboutLead": "Established in 2018 by Avej Khan, Khan MultiServices & CSC Center is located near Nasib Tea House on Main Road, Badnapur, District Jalna.",
+    "aboutBody": "Our goal is simple: save students, farmers, senior citizens, and local business owners unnecessary travel and confusion by helping them prepare accurate applications, verify document checklists, and access essential digital and banking services locally.",
+    "founderName": "Avej Khan",
+    "founderRole": "Founder & Managing Director",
+    "founderQuote": "Every citizen who walks through our door deserves clear guidance, honest pricing, and careful document handling without confusion.",
+    "establishedYear": "2018",
+    "address": "Near Nasib Tea House, Main Road, Badnapur, District Jalna, Maharashtra – 431202",
+    "primaryPhone": "+91 99600 11736",
+    "secondaryPhone": "+91 95524 40288",
+    "whatsappNumber": "919960011736",
+    "hoursWeekdays": "Monday – Saturday: 9:00 AM – 8:00 PM",
+    "hoursSunday": "Sunday: Closed",
+    "mapEmbedUrl": "https://www.google.com/maps?q=19.8689,75.7224&z=16&output=embed",
+    "mapDirectionsUrl": "https://www.google.com/maps/search/?api=1&query=Khan+Multiservices+Main+Road+Near+Nasib+Tea+House+Badnapur+Jalna+Maharashtra+431202",
+    "disclaimer": "Khan MultiServices & CSC Center is an independent private digital assistance and Common Service Center facility. We are not a government department; official approvals and timelines depend solely on the respective government portals and authorities."
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "What documents are typically needed for an Aadhaar address update?",
+      "answer": "You generally need a valid supporting address proof matching UIDAI's official list (such as a Voter ID, recent Electricity Bill, Bank Passbook, or Ration Card) along with your active mobile number. Visit our center or message us on WhatsApp so we can confirm the current UIDAI document list before you visit.",
+      "category": "Aadhaar & Identity",
+      "order": 1
+    },
+    {
+      "id": "faq-2",
+      "question": "Can I withdraw cash from any bank using Aadhaar (AEPS)?",
+      "answer": "Yes, if your bank account is linked/seeded with your Aadhaar number. The account holder must be physically present at our center for biometric (fingerprint) authentication. Daily limits depend on your bank's rules.",
+      "category": "Banking & AEPS",
+      "order": 2
+    },
+    {
+      "id": "faq-3",
+      "question": "Can I share my documents on WhatsApp before visiting?",
+      "answer": "Yes! For online forms such as scholarships, exam applications, bill payments, ticket bookings, or document pre-checks, you can send clear photos on WhatsApp (+91 99600 11736) to check what is required before coming in. Services requiring biometric verification always require a physical visit.",
+      "category": "General",
+      "order": 3
+    },
+    {
+      "id": "faq-4",
+      "question": "What are your working hours and weekly off?",
+      "answer": "We are open Monday to Saturday from 9:00 AM to 8:00 PM. We remain closed on Sundays and major public holidays.",
+      "category": "Timings & Location",
+      "order": 4
+    },
+    {
+      "id": "faq-5",
+      "question": "How are service charges and government fees handled?",
+      "answer": "Where an official portal or government fee applies, it is charged as per the respective portal plus our transparent center processing/assistance charge. Contact us or ask at the counter before applying to confirm exact charges for your specific case.",
+      "category": "Pricing & Transparency",
+      "order": 5
+    },
+    {
+      "id": "faq-6",
+      "question": "Do you help farmers with PM-Kisan e-KYC and state certificates?",
+      "answer": "Yes, we assist farmers and residents with PM-Kisan e-KYC checks, 7/12 document scanning/printing, and MahaOnline/Aaple Sarkar applications for Income, Caste, and Domicile certificates.",
+      "category": "Schemes & Certificates",
+      "order": 6
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "rev-1",
+      "name": "Aamir Sheikh",
+      "role": "Local Resident, Badnapur",
+      "rating": 5,
+      "quote": "Khan MultiServices saved me multiple trips! They checked all my spelling details carefully before submitting my document update request.",
+      "service": "Document Assistance",
+      "initials": "AS"
+    },
+    {
+      "id": "rev-2",
+      "name": "Dnyaneshwar Patil",
+      "role": "Farmer, Jalna District",
+      "rating": 5,
+      "quote": "I rely on their money transfer desk to send funds home safely. Every transaction comes with an immediate printed receipt.",
+      "service": "Money Transfer",
+      "initials": "DP"
+    },
+    {
+      "id": "rev-3",
+      "name": "Shruti Deshmukh",
+      "role": "Engineering Student",
+      "rating": 5,
+      "quote": "Very helpful for students. They patiently reviewed my documents and completed my MahaDBT scholarship form without errors.",
+      "service": "Education Services",
+      "initials": "SD"
+    },
+    {
+      "id": "rev-4",
+      "name": "Priya Sharma",
+      "role": "Small Business Owner",
+      "rating": 5,
+      "quote": "Got my Shop Act intimation and Udyam registration sorted smoothly. Avej Khan explained every document clearly.",
+      "service": "Business and CSC Services",
+      "initials": "PS"
+    },
+    {
+      "id": "rev-5",
+      "name": "Rahul Verma",
+      "role": "Frequent Traveler",
+      "rating": 5,
+      "quote": "Great assistance with my passport form checklist and PSK appointment slot booking.",
+      "service": "Passport Assistance",
+      "initials": "RV"
+    },
+    {
+      "id": "rev-6",
+      "name": "Ramesh Joshi",
+      "role": "Retired Teacher",
+      "rating": 5,
+      "quote": "For senior citizens, visiting distant bank branches is difficult. Here I use AEPS cash withdrawal in minutes with polite support.",
+      "service": "Banking and AEPS",
+      "initials": "RJ"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Digital Application & Form Desk",
+      "category": "E-Governance",
+      "description": "Assisted online portal filing for PAN, Voter ID, certificates, and citizen services.",
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80",
+      "alt": "Digital application and form verification workstation"
+    },
+    {
+      "id": "gal-2",
+      "title": "AEPS & Micro-ATM Banking Desk",
+      "category": "Banking & AEPS",
+      "description": "Convenient Aadhaar-enabled cash withdrawal and balance enquiry counter for Badnapur residents.",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80",
+      "alt": "Banking and digital payment terminal counter"
+    },
+    {
+      "id": "gal-3",
+      "title": "Student Scholarship & Exam Portal",
+      "category": "Education",
+      "description": "Dedicated support for MahaDBT, NSP scholarships, and competitive exam registrations.",
+      "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80",
+      "alt": "Student scholarship and exam form filling assistance"
+    },
+    {
+      "id": "gal-4",
+      "title": "High-Speed Xerox, Print & Lamination",
+      "category": "Printing & Scanning",
+      "description": "Color/B&W printing, document scanning, PDF compression, and thermal lamination.",
+      "image": "https://images.unsplash.com/photo-1612832021455-245704c6755a?auto=format&fit=crop&w=900&q=80",
+      "alt": "Document printing and photocopy equipment"
+    },
+    {
+      "id": "gal-5",
+      "title": "Business & Tax Compliance Support",
+      "category": "Business Services",
+      "description": "Udyam, Shop Act, FSSAI, ITR, GST, and Digital Signature documentation support.",
+      "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80",
+      "alt": "Business licensing and tax documentation support"
+    },
+    {
+      "id": "gal-6",
+      "title": "Citizen Consultation & Document Review",
+      "category": "Customer Care",
+      "description": "Pre-checking required documents carefully before submitting any online application.",
+      "image": "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=900&q=80",
+      "alt": "Community citizen service assistance"
+    }
+  ]
+}
