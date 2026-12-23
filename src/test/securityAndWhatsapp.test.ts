@@ -1,9 +1,19 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { getActiveSession, loginAdmin, logoutAdmin } from '../services/auth/authService';
-import { sanitizeUrl, slugify } from '../utils/security';
+import { sanitizeUrl, sha256Hex, slugify } from '../utils/security';
 import { buildServiceWhatsAppMessage, getServiceWhatsAppUrl } from '../utils/whatsapp';
 
 describe('Security & WhatsApp Helpers', () => {
+  beforeEach(() => {
+    vi.stubEnv('VITE_ADMIN_DEMO_MODE', 'true');
+    vi.stubEnv('VITE_ADMIN_USERNAME', 'admin');
+    vi.stubEnv('VITE_ADMIN_PASSWORD_HASH', '');
+  });
+
+  afterEach(() => {
+    vi.unstubAllEnvs();
+  });
+
   it('blocks dangerous URLs and allows safe http/https/relative/raster data URLs', () => {
     expect(sanitizeUrl('javascript:alert(1)')).toBe('');
     expect(sanitizeUrl('vbscript:msgbox(1)')).toBe('');
@@ -41,5 +51,19 @@ describe('Security & WhatsApp Helpers', () => {
 
     logoutAdmin();
     expect(getActiveSession()).toBeNull();
+  });
+
+  it('verifies configured SHA-256 credentials and rejects invalid credentials', async () => {
+    const testHash = await sha256Hex('StrongPass#2026');
+    vi.stubEnv('VITE_ADMIN_DEMO_MODE', 'false');
+    vi.stubEnv('VITE_ADMIN_USERNAME', 'owner@example.com');
+    vi.stubEnv('VITE_ADMIN_PASSWORD_HASH', testHash);
+
+    await expect(loginAdmin('owner@example.com', 'wrongpass')).rejects.toThrow(/Invalid admin credentials/i);
+    await expect(loginAdmin('other@example.com', 'StrongPass#2026')).rejects.toThrow(/Invalid admin credentials/i);
+
+    const session = await loginAdmin('owner@example.com', 'StrongPass#2026');
+    expect(session.username).toBe('owner@example.com');
+    expect(session.authMode).toBe('env-hash');
   });
 });

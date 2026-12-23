@@ -1,6 +1,6 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-import { describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { AppRoutes } from '../App';
 import { AuthProvider } from '../context/AuthContext';
 import { DataProvider } from '../context/DataContext';
@@ -21,6 +21,16 @@ function renderAt(path: string) {
 }
 
 describe('Application Routing, Public Pages, i18n, and Admin Flows', () => {
+  beforeEach(() => {
+    vi.stubEnv('VITE_ADMIN_DEMO_MODE', 'true');
+    vi.stubEnv('VITE_ADMIN_USERNAME', 'admin');
+    vi.stubEnv('VITE_ADMIN_PASSWORD_HASH', '');
+  });
+
+  afterEach(() => {
+    vi.unstubAllEnvs();
+  });
+
   it('renders Homepage with business details and switches languages (EN -> मराठी -> हिंदी)', async () => {
     renderAt('/');
     const addresses = await screen.findAllByText(/Near Nasib Tea House, Main Road, Badnapur/i);

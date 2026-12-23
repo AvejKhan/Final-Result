@@ -36,6 +36,9 @@ jobs:
       - name: Build production bundle
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_ADMIN_DEMO_MODE: ${{ vars.VITE_ADMIN_DEMO_MODE || 'true' }}
+          VITE_ADMIN_USERNAME: ${{ vars.VITE_ADMIN_USERNAME || 'admin' }}
+          VITE_ADMIN_PASSWORD_HASH: ${{ vars.VITE_ADMIN_PASSWORD_HASH || '' }}
         run: npm run build
 
       - name: Create SPA 404 fallback
